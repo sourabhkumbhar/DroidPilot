@@ -1,0 +1,53 @@
+{
+  "name": "@droidpilot/core",
+  "version": "0.4.0",
+  "description": "MCP server for AI-driven Android device control via ADB",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "droidpilot": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "android",
+    "adb",
+    "testing",
+    "ai",
+    "automation",
+    "ui-testing",
+    "llm",
+    "agent",
+    "droidpilot"
+  ],
+  "author": "Sourabh Kumbhar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sourabhkumbhar/droidpilot.git",
+    "directory": "packages/core"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.28.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

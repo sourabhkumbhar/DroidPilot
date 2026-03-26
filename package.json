@@ -1,0 +1,27 @@
+{
+  "name": "droidpilot",
+  "version": "0.4.0",
+  "private": true,
+  "description": "AI-driven Android testing — MCP server that lets AI agents control Android devices via ADB",
+  "workspaces": [
+    "packages/core"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=packages/core",
+    "dev": "npm run dev --workspace=packages/core",
+    "start": "npm run start --workspace=packages/core"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sourabhkumbhar/droidpilot.git"
+  },
+  "homepage": "https://github.com/sourabhkumbhar/droidpilot#readme",
+  "bugs": {
+    "url": "https://github.com/sourabhkumbhar/droidpilot/issues"
+  },
+  "author": "Sourabh Kumbhar",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
